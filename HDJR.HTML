@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" placeholder="ism">
+        <input type="text" placeholder="familiya">
+        <button onclick="yarat()">ok</button>
+        <script>
+            function yarat(){
+                let ism = document.getElementsByTagName('input')[0].value
+                let familya = document.getElementsByTagName('input')[1].value
+                let b1 =document.createElement('b')
+                b1.innerHTML = ism
+                let b2 =document.createElement('b')
+                b1.innerHTML = familya + '<br>'
+
+            }
+        </script>
+</body>
+</html>
